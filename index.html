@@ -28,12 +28,13 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--black);color:v
 #bg-canvas{position:fixed;inset:0;z-index:1;pointer-events:none;}
 
 /* ── YOUTUBE BACKGROUND ──────────────────────────────────── */
-#yt-wrap{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;}
+#yt-wrap{position:fixed;inset:0;z-index:0;overflow:hidden;pointer-events:none;opacity:0;transition:opacity 1.4s ease;}
+#yt-wrap.ready{opacity:1;}
 #yt-wrap::after{content:'';position:absolute;inset:0;
   background:linear-gradient(180deg,rgba(6,6,8,.55) 0%,rgba(6,6,8,.40) 45%,rgba(6,6,8,.78) 100%);}
 #yt-player{position:absolute;top:50%;left:50%;
-  /* enlarged and shifted up so the bottom ~16% (where captions appear) falls outside the screen */
-  transform:translate(-50%,-56%) scale(1.22);
+  /* enlarged and shifted DOWN so the top title bar and the bottom captions/controls fall outside the screen */
+  transform:translate(-50%,-44%) scale(1.5);
   width:100vw;height:56.25vw;min-height:100%;min-width:177.78vh;}
 
 /* ── APP SHELL ───────────────────────────────────────────── */
@@ -1091,7 +1092,7 @@ window.onYouTubeIframeAPIReady=function(){
   new YT.Player('yt-player',{videoId:YT_BG_VIDEO_ID,
     playerVars:{autoplay:1,mute:1,loop:1,controls:0,cc_load_policy:0,rel:0,modestbranding:1,playsinline:1,disablekb:1,iv_load_policy:3,playlist:YT_BG_VIDEO_ID},
     events:{onReady:function(e){e.target.mute();e.target.playVideo();},
-            onStateChange:function(e){if(e.data===YT.PlayerState.ENDED)e.target.playVideo();}}});
+            onStateChange:function(e){if(e.data===YT.PlayerState.ENDED)e.target.playVideo();if(e.data===YT.PlayerState.PLAYING){var w=document.getElementById('yt-wrap');if(w)setTimeout(function(){w.classList.add('ready');},700);}}}});
 };
 </script>
 <script>
