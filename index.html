@@ -482,6 +482,13 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--black);color:v
 .v2-talk .msg{font-size:13px;margin:10px 0 0;color:#00FF55}.v2-talk .msg.err{color:#ff6b6b}
 .v2-talk .ct{font-size:12px;color:rgba(255,255,255,.55);margin:14px 0 0}.v2-talk .ct a{color:#fff}
 </style>
+<style id="look-v2-music">
+#hero-music h2{font-family:'Bebas Neue',sans-serif!important;font-weight:400!important;letter-spacing:.02em!important;font-size:clamp(44px,7vw,84px)!important;line-height:1!important}
+#hero-music [style*="border:1px solid"],#hero-music iframe{border-radius:22px!important}
+#hero-music a[style*="border:1px solid rgba(0,255,85"]{border-radius:999px!important;transition:box-shadow .3s,background .3s,color .3s}
+#hero-music a[style*="border:1px solid rgba(0,255,85"]:hover{background:#00FF55!important;color:#050507!important;box-shadow:0 0 24px rgba(0,255,85,.45)}
+#hero-music img{border-radius:18px}
+</style>
 </head>
 <body>
 <canvas id="bg-canvas"></canvas>
@@ -569,6 +576,15 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--black);color:v
 
       <div style="height:1px;background:rgba(255,255,255,.1);margin:clamp(48px,8vh,88px) 0;"></div>
 
+      <!-- LIVE DESTACADO (de Beacons) -->
+      <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--acid);">YouTube · Destacado</span>
+      <h2 style="font-family:'Bodoni Moda',serif;font-weight:700;font-size:clamp(28px,5vw,56px);text-transform:uppercase;letter-spacing:.08em;margin:8px 0 26px;color:#fff;">Live</h2>
+      <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border:1px solid rgba(255,255,255,.08);border-radius:22px;">
+        <iframe style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;" src="https://www.youtube.com/embed/2k7l6mecZ6w?start=89&rel=0&modestbranding=1&color=white" allowfullscreen loading="lazy" title="DJ Matt ID — Live"></iframe>
+      </div>
+      <div style="margin-top:28px;"><a href="https://li.sten.to/mattidlive" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Ver en vivo →</a></div>
+      <div style="height:1px;background:rgba(255,255,255,.1);margin:clamp(48px,8vh,88px) 0;"></div>
+
       <!-- MIXES (YouTube live playlist) -->
       <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--acid);">YouTube · En vivo</span>
       <h2 style="font-family:'Bodoni Moda',serif;font-weight:700;font-size:clamp(28px,5vw,56px);text-transform:uppercase;letter-spacing:.08em;margin:8px 0 26px;color:#fff;">Mixes</h2>
@@ -584,7 +600,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--black);color:v
       <span style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--acid);">Apple Music · iTunes · y más</span>
       <h2 style="font-family:'Bodoni Moda',serif;font-weight:700;font-size:clamp(28px,5vw,56px);text-transform:uppercase;letter-spacing:.08em;margin:8px 0 26px;color:#fff;" data-t="mu_all">Todas las plataformas</h2>
       <p class="pg-lead" data-t="mu_all_p" style="margin-bottom:22px;">Escuchá y descargá mi música en tu tienda favorita.</p>
-      <div style="display:flex;flex-wrap:wrap;gap:12px;"><a href="https://li.sten.to/9k9m08u1" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">No che →</a><a href="https://li.sten.to/taconesrotos" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Tacones Rotos →</a><a href="https://li.sten.to/mattrmx" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Remixes →</a><a href="https://li.sten.to/mattidsets" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Sets →</a></div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;"><a href="https://li.sten.to/9k9m08u1" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">No che →</a><a href="https://li.sten.to/taconesrotos" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Tacones Rotos →</a><a href="https://li.sten.to/mattrmx" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Remixes →</a><a href="https://li.sten.to/mattidsets" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Sets →</a><a href="https://li.sten.to/mattidlive" target="_blank" rel="noopener" style="font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--acid);text-decoration:none;border:1px solid rgba(0,255,85,.45);padding:14px 26px;display:inline-block;">Live →</a></div>
 
       <div style="height:1px;background:rgba(255,255,255,.1);margin:clamp(48px,8vh,88px) 0;"></div>
 
